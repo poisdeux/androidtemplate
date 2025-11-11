@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dismiss">Dismiss</string>
+    <string name="unknown">Unknown</string>
+    <string name="oops_something_went_wrong">Oops something went wrong!</string>
+    <string name="retry">Retry</string>
+    <string name="check_your_network_connection">Check your network connection</string>
+    <string name="network_is_disabled">Network is disabled</string>
+    <string name="there_seems_to_be_an_issue_on_our_side_we_are_working_on_it_and_hope_to_be_back_on_our_feet_soon">There seems to be an issue on our side. We are working on it and hope to be back on our feet soon.</string>
+    <string name="no_space_left_on_device">No space left on device</string>
+</resources>
